@@ -1,4 +1,4 @@
-
+Privacy Policy
 
 Zeeshan Ahmed built the PAS-to-GWAS app as a Free app. This SERVICE is provided by Zeeshan Ahmed at no cost and is intended for use as is.
 
