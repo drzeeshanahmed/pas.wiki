@@ -8,9 +8,7 @@ PAS-Gen ("us", "we", or "our") operates the PAS-Gen mobile application
 
 This page informs you of our policies regarding the collection, use, and
 disclosure of personal data when you use our Service and the choices you have
-associated with that data. The Privacy Policy for PAS-Gen is based on
-the[TermsFeed's Privacy Policy Template](https://termsfeed.com/blog/sample-
-privacy-policy-template/).
+associated with that data.
 
 We use your data to provide and improve the Service. By using the Service, you
 agree to the collection and use of information in accordance with this policy.
@@ -145,10 +143,6 @@ action is necessary to:
     Service
   * To protect the personal safety of users of the Service or the public
   * To protect against legal liability
-
-As an European citizen, under GDPR, you have certain individual rights. You
-can learn more about these guides in the [GDPR
-Guide](https://termsfeed.com/blog/gdpr/#Individual_Rights_Under_the_GDPR).
 
 Security of Data  
 ----------------
