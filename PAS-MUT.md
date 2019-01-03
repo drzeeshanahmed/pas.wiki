@@ -1,4 +1,4 @@
-Privacy Policy  
+Privacy Policy & Support  
 ==============
 
 Effective date: January 03, 2019
