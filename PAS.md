@@ -3,7 +3,7 @@ Privacy Policy & Support
 
 Effective date: January 05, 2019
 
-PROMIS-APP ("us", "we", or "our") operates the PROMIS-APP mobile application
+PAS ("us", "we", or "our") operates the PAS mobile application
 (hereinafter referred to as the "Service").
 
 This page informs you of our policies regarding the collection, use, and
@@ -20,7 +20,7 @@ Definitions
 
   * Service
 
-    Service is the PROMIS-APP mobile application operated by PROMIS-APP
+    Service is the PAS mobile application operated by PAS
 
   * Personal Data
 
@@ -95,7 +95,7 @@ Examples of Cookies we use:
 Use of Data  
 -----------
 
-PROMIS-APP uses the collected data for various purposes:
+PAS uses the collected data for various purposes:
 
   * To provide and maintain the Service
   * To notify you about changes to our Service
@@ -122,7 +122,7 @@ States and process it there.
 Your consent to this Privacy Policy followed by your submission of such
 information represents your agreement to that transfer.
 
-PROMIS-APP will take all steps reasonably necessary to ensure that your data
+PAS will take all steps reasonably necessary to ensure that your data
 is treated securely and in accordance with this Privacy Policy and no transfer
 of your Personal Data will take place to an organization or a country unless
 there are adequate controls in place including the security of your data and
@@ -134,11 +134,11 @@ Disclosure Of Data
 Legal Requirements  
 ~~~~~~~~~~~~~~~~~~
 
-PROMIS-APP may disclose your Personal Data in the good faith belief that such
+PAS may disclose your Personal Data in the good faith belief that such
 action is necessary to:
 
   * To comply with a legal obligation
-  * To protect and defend the rights or property of PROMIS-APP
+  * To protect and defend the rights or property of PAS
   * To prevent or investigate possible wrongdoing in connection with the
     Service
   * To protect the personal safety of users of the Service or the public
