@@ -202,7 +202,5 @@ page.
 Contact Us  
 ----------
 
-If you have any questions about this Privacy Policy, please contact us:
-
-  * By email: zahmed@uchc.edu
+If you have any questions about this Privacy Policy, please contact us.
 
