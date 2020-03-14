@@ -1,1 +1,1 @@
-Welcome to the promis-app-suite wiki!
+Welcome to the PAS wiki!
